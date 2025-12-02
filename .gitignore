@@ -1,0 +1,6 @@
+node_modules
+start.sh
+*.xpi
+.env
+.DS_Store
+bootstrap.js

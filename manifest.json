@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Convert to Preprint",
+  "version": "0.1.0",
+  "description": "Press \"p\" in the items pane to convert selected items to the preprint type.",
+  "author": "Ivan",
+  "applications": {
+    "zotero": {
+      "id": "convert-to-preprint@ivan.dev",
+      "strict_min_version": "6.999",
+      "strict_max_version": "7.*",
+      "update_url": "https://example.com/zotero-convert-to-preprint/update.json"
+    }
+  },
+  "legacy": {
+    "type": "bootstrap",
+    "options": {
+      "bootstrapPath": "bootstrap.js"
+    }
+  }
+}
+
